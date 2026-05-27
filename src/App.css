@@ -1,0 +1,63 @@
+/* ============================================
+   FILE: src/App.css
+============================================ */
+
+.app {
+
+  text-align: center;
+
+  padding: 30px;
+
+  font-family: Arial, sans-serif;
+}
+
+.main-heading {
+
+  margin-bottom: 20px;
+}
+
+.search-input {
+
+  padding: 10px;
+
+  width: 300px;
+
+  border-radius: 5px;
+
+  border: 1px solid gray;
+
+  margin-bottom: 20px;
+}
+
+.genre-buttons {
+
+  margin-bottom: 30px;
+}
+
+.genre-buttons button {
+
+  margin: 5px;
+
+  padding: 8px 14px;
+
+  border: none;
+
+  border-radius: 5px;
+
+  background-color: #007bff;
+
+  color: white;
+
+  cursor: pointer;
+}
+
+.movie-container {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 20px;
+}
